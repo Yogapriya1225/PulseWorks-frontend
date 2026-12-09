@@ -18,3 +18,4 @@ export async function request(path, { method = 'GET', body } = {}) {
   }
   return data;
 }
+
