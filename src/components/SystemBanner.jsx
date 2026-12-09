@@ -1,3 +1,9 @@
 export default function SystemBanner() {
-  return <div className="system-banner">PulseWorks AI | {import.meta.env.MODE}</div>;
+  const mode = (import.meta.env.MODE || 'development').toUpperCase();
+  return (
+    <div className="env-pill">
+      <span className="env-dot" aria-hidden="true" />
+      <span>{mode} ENVIRONMENT</span>
+    </div>
+  );
 }
